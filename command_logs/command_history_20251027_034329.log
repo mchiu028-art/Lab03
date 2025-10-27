@@ -2,3 +2,13 @@
 [2025-10-27 03:48:35] [/workspaces/Lab03] git status
 [2025-10-27 03:48:49] [/workspaces/Lab03] git add contacts.txt
 [2025-10-27 03:48:53] [/workspaces/Lab03] git add sample.txt
+[2025-10-27 03:49:02] [/workspaces/Lab03] git add command_logs/
+[2025-10-27 03:49:12] [/workspaces/Lab03] git add copy_contacts/txt
+[2025-10-27 03:49:15] [/workspaces/Lab03] git status
+[2025-10-27 03:50:17] [/workspaces/Lab03] git commit
+[2025-10-27 03:50:31] [/workspaces/Lab03] git status
+[2025-10-27 03:50:40] [/workspaces/Lab03] git commit -m
+[2025-10-27 03:50:48] [/workspaces/Lab03] git commit -m "lab 3"
+[2025-10-27 03:50:53] [/workspaces/Lab03] git push
+[2025-10-27 03:51:09] [/workspaces/Lab03] git status
+[2025-10-27 03:51:14] [/workspaces/Lab03] git push
