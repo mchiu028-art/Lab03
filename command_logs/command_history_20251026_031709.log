@@ -1,0 +1,23 @@
+[2025-10-26 03:17:09] [/workspaces/Lab03] source .devcontainer/shell.sh
+[2025-10-26 03:18:40] [/workspaces/Lab03] grep ERROR system.log
+[2025-10-26 03:18:55] [/workspaces/Lab03] grep -i "warning" system.log
+[2025-10-26 03:19:40] [/workspaces/Lab03] grep -n "INFO" 
+[2025-10-26 03:19:46] [/workspaces/Lab03] grep -n "INFO" system.log
+[2025-10-26 03:21:14] [/workspaces/Lab03] grep -E 'ERROR|WARNING|INFO' -c
+[2025-10-26 03:21:21] [/workspaces/Lab03] grep -E 'ERROR|WARNING|INFO' system.log -c
+[2025-10-26 03:22:29] [/workspaces/Lab03] grep "^2025-04-01 1" system.log
+[2025-10-26 03:25:27] [/workspaces/Lab03] grep -E "\b([0-9]{1,3}\.){3}[0-9]{1,3}\b" system.log
+[2025-10-26 03:25:48] [/workspaces/Lab03] grep -E "\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,6}\b" contacts.txt
+[2025-10-26 03:27:05] [/workspaces/Lab03] sed "s/ERROR/CRITICAL" system.log
+[2025-10-26 03:29:00] [/workspaces/Lab03] sed "s/ERROR/CRITICAL/g" system.log
+[2025-10-26 03:34:06] [/workspaces/Lab03] sed '/^$/d'
+[2025-10-26 03:34:12] [/workspaces/Lab03] sed '/^$/d' sample.txt
+[2025-10-26 03:36:03] [/workspaces/Lab03] sed -i '/^$/d' sample.txt
+[2025-10-26 03:40:01] [/workspaces/Lab03] sed -i -e 's/Manager/Team Lead/g' contacts.txt
+[2025-10-26 03:40:39] [/workspaces/Lab03] sed -i -e 's/Developer/Software Engineer/g' contacts.txt
+[2025-10-26 03:42:35] [/workspaces/Lab03] cp contacts.txt copy_contacts.txt
+[2025-10-26 03:43:10] [/workspaces/Lab03] sed -i 's/^/PROCESSED /' copy_contacts.txt
+[2025-10-26 03:48:19] [/workspaces/Lab03] awk ‘{print $1, $3}’ contacts.txt
+[2025-10-26 03:48:48] [/workspaces/Lab03] awk '{print $1, $3}' contacts.txt
+[2025-10-26 03:50:07] [/workspaces/Lab03] awk ‘$1 > 10’ sales.txt
+[2025-10-26 03:50:23] [/workspaces/Lab03] awk '$1 > 10' sales.txt
